@@ -18,7 +18,7 @@ The biggest resource I added during this project was official documentation. I u
 
 ## Transferable Skills
 
-This project gave me a lot more experience with debugging hardware and software together. Instead of guessing what was wrong, I got into the habit of testing one subsystem at a time before putting everything back together. That approach made troubleshooting much easier and is something I'll carry into future projects. I also became much more comfortable working with GPIO, I2C, UART, interrupts, and state machines.
+This project gave me a lot more experience with debugging hardware and software together. Instead of guessing what was wrong, I tried to isolate the issue and confirm its origin via print statements. That approach made troubleshooting much easier and is something I'll carry into future projects. I also became much more comfortable working with GPIO, I2C, UART, interrupts, and state machines.
 
 ## Maintainability, Readability, and Adaptability
 
